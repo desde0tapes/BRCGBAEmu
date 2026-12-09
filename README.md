@@ -13,4 +13,6 @@ ROMs library:
 
 Game Boy ROMs allowed!
 
-To set an artwork, utilize 128x128 png's named exactly the same as the rom file
+To set an artwork in the library, utilize 128x128 png's named exactly the same as the rom file
+
+<img width="1247" height="417" alt="image" src="https://github.com/user-attachments/assets/15a1bef5-2682-41f2-b190-a4fa2be0fd7e" />
