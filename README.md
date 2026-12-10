@@ -34,3 +34,4 @@ I included one for regular Gameboy playing too !
 
 Have fun creating skins! I recommend using https://ditherit.com/ and a few aseprite edits and you can get dithered transparent edits ones like the ones I used !
 
+<img width="280" height="450" alt="hgrawya" src="https://github.com/user-attachments/assets/45a977fd-24f8-46a8-a134-246589adab33" />
