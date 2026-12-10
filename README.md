@@ -32,5 +32,5 @@ I included one for regular Gameboy playing too !
 
 <img width="351" height="529" alt="jfjwjegfgwa4j" src="https://github.com/user-attachments/assets/7c05b499-d48d-47e1-a729-2f40485cbbe7" />
 
-Have fun creating skins! I recommend using https://ditherit.com/ and a few aseprite edits and you can get transparent ones like the ones I used !
+Have fun creating skins! I recommend using https://ditherit.com/ and a few aseprite edits and you can get dithered transparent edits ones like the ones I used !
 
